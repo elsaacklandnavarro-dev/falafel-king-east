@@ -12,12 +12,9 @@
   <meta name="twitter:card" content="summary">
   <meta name="twitter:title" content="Falafel King East — Broomhill, Sheffield">
   <meta name="twitter:description" content="Authentic Middle Eastern street food in Broomhill, Sheffield. Rated 4.8 stars across 128+ Google reviews.">
-  <!-- Demo preview: keep out of search results until launch, then remove this line. -->
+  <!-- Preview: keep out of search results until the business approves launch, then remove this line. -->
   <meta name="robots" content="noindex, nofollow">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23141210'/%3E%3Ctext x='32' y='43' font-family='Arial,sans-serif' font-size='34' font-weight='800' fill='%23F59E0B' text-anchor='middle'%3EF%3C/text%3E%3C/svg%3E">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
   <script type="application/ld+json">
   {
@@ -26,7 +23,11 @@
     "name": "Falafel King East",
     "slogan": "Authentic Middle Eastern Street Food in Broomhill, Sheffield",
     "servesCuisine": "Middle Eastern",
-    "telephone": "0121 824 7217",
+    "telephone": "+44 121 824 7217",
+    "priceRange": "£",
+    "hasMenu": "#menu",
+    "sameAs": ["https://www.instagram.com/falafel_king_east"],
+    "geo": {"@type": "GeoCoordinates", "latitude": 53.378954, "longitude": -1.498259},
     "address": {
       "@type": "PostalAddress",
       "streetAddress": "140 Whitham Rd, Broomhill",
@@ -94,13 +95,18 @@
             <a class="btn btn-secondary" href="tel:01218247217">Call 0121 824 7217</a>
           </div>
           <p class="hero-address">140 Whitham Rd, Broomhill, Sheffield S10 2SR</p>
+          <ul class="trust-chips" aria-label="Good to know">
+            <li>Vegetarian falafel wraps</li>
+            <li>5★ food hygiene rating</li>
+            <li>Wraps, bowls &amp; specials</li>
+          </ul>
         </div>
 
         <aside class="info-card" aria-label="Opening hours and quick information">
-          <p class="info-card-label">Open Today / Quick Info</p>
+          <p class="info-card-label">Opening hours</p>
           <p class="open-status" id="open-status">
             <span class="status-dot" aria-hidden="true"></span>
-            <span id="open-status-text">Mon–Sat 10:00 AM – 8:00 PM · Sun 10:00 AM – 7:00 PM</span>
+            <span id="open-status-text">Mon–Sat 10am–8pm · Sun 10am–7pm</span>
           </p>
           <dl class="quick-info">
             <div>
@@ -113,7 +119,10 @@
             </div>
             <div>
               <dt>Google rating</dt>
-              <dd>4.8★ from 128+ reviews</dd>
+              <dd>4.8★ from 128+ reviews</dd></div>
+            <div>
+              <dt>Food hygiene</dt>
+              <dd>5★ Very Good (Jul 2025)</dd>
             </div>
           </dl>
           <a class="btn btn-directions" href="https://maps.google.com/?q=Falafel+King+East+140+Whitham+Rd+Sheffield" target="_blank" rel="noopener">Get Directions</a>
@@ -127,7 +136,7 @@
       <div class="container">
         <p class="eyebrow">Our Menu</p>
         <h2>Wraps or salad bowls, made your way</h2>
-        <p class="section-intro">Pick your style, choose your favourite filling, and finish with your choice of sauce. In-store prices from the menu board — call <a href="tel:01218247217">0121 824 7217</a> to order or ask about allergens.</p>
+        <p class="section-intro">Falafel, chicken, lamb and halloumi wraps and bowls, finished with your choice of sauce. Board prices are shown where confirmed — call <a href="tel:01218247217">0121 824 7217</a> to order or ask about allergens.</p>
 
         <div class="menu-tabs" role="tablist" aria-label="Menu categories">
           <button class="menu-tab is-active" role="tab" id="tab-wraps" aria-controls="panel-wraps" aria-selected="true" type="button">Wraps &amp; Bowls</button>
@@ -136,7 +145,14 @@
         </div>
 
         <div class="menu-panel" role="tabpanel" id="panel-wraps" aria-labelledby="tab-wraps">
-          <h3 class="panel-heading">Choose your favourite filling</h3>
+                    <div class="popular-grid" aria-label="Popular choices">
+            <article class="popular-card"><span class="popular-tag">Vegetarian</span><h4>Falafel Wrap with Halloumi</h4><p>Crisp falafel, halloumi and mixed salad.</p></article>
+            <article class="popular-card"><span class="popular-tag">Vegetarian</span><h4>Falafel Wrap with Hummus</h4><p>Crisp falafel, hummus and mixed salad.</p></article>
+            <article class="popular-card"><span class="popular-tag">Popular</span><h4>Mixed Falafel &amp; Chicken Wrap</h4><p>Falafel and chicken with mixed salad.</p></article>
+            <article class="popular-card"><span class="popular-tag">Popular</span><h4>Chicken Tandoori Wrap</h4><p>Chicken tandoori with mixed salad; add halloumi, aubergine or avocado.</p></article>
+          </div>
+          <p class="menu-note">More falafel combinations include cauliflower, aubergine, spicy potato, avocado, green peppers and egg. Ask in store for today’s full range and prices.</p>
+          <h3 class="panel-heading panel-heading-spaced">Lamb wraps &amp; bowls — board prices</h3>
           <div class="table-wrap">
             <table class="price-table">
               <caption class="visually-hidden">Wrap and salad bowl prices by filling and size</caption>
@@ -152,7 +168,7 @@
               </tbody>
             </table>
           </div>
-          <p class="menu-note">Make it a meal for +£3.50. Ask in store for the full range of fillings and toppings.</p>
+          <p class="menu-note">Make it a meal for +£3.50 — ask in store what today’s meal deal includes.</p>
         </div>
 
         <div class="menu-panel" role="tabpanel" id="panel-boxes" aria-labelledby="tab-boxes">
@@ -167,11 +183,9 @@
               <p>Choose any 3 toppings.</p>
             </article>
             <article class="menu-item">
-              <div class="menu-item-top"><h4>Chicken &amp; Chips Bowl</h4><span class="price">£7.99</span></div>
-            </article>
+              <div class="menu-item-top"><h4>Chicken &amp; Chips Bowl</h4><span class="price">£7.99</span></div><p>Chicken served over chips.</p></article>
             <article class="menu-item">
-              <div class="menu-item-top"><h4>Lamb &amp; Chips Bowl</h4><span class="price">£7.99</span></div>
-            </article>
+              <div class="menu-item-top"><h4>Lamb &amp; Chips Bowl</h4><span class="price">£7.99</span></div><p>Lamb served over chips.</p></article>
           </div>
         </div>
 
@@ -188,6 +202,7 @@
           </div>
 
           <h3 class="panel-heading panel-heading-spaced">Sauces</h3>
+          <p class="menu-note menu-note-top">Choose your sauce when you order; ask in store if any extras apply.</p>
           <ul class="tag-list">
             <li>King Special</li>
             <li>Tahini</li>
@@ -216,18 +231,22 @@
           </div>
         </div>
 
-        <p class="menu-note">Prices transcribed from the in-store menu board (Oct 2026). Please ask in store about allergen content before ordering.</p>
+        <p class="menu-note">Board prices checked Oct 2026 and may change. Please ask in store about allergens, halal options and today’s full menu before ordering.</p>
       </div>
     </section>
 
     <!-- Reviews -->
     <section class="section section-dark" id="reviews">
       <div class="container reviews-inner">
-        <p class="eyebrow eyebrow-light">Social Proof</p>
+        <p class="eyebrow eyebrow-light">Customer reviews</p>
         <p class="big-rating"><span aria-hidden="true">★★★★★</span></p>
         <h2>Rated 4.8 stars by 128+ customers on Google</h2>
-        <p class="section-intro section-intro-light">See what Broomhill is saying — and add your own review after your next falafel fix.</p>
-        <a class="btn btn-primary" href="https://maps.google.com/?q=Falafel+King+East+140+Whitham+Rd+Sheffield" target="_blank" rel="noopener">Read Google Reviews</a>
+        <p class="section-intro section-intro-light">Fresh salads, generous wraps and friendly service keep Broomhill coming back. Read the latest reviews on Google, or follow the shop on Instagram.</p>
+        <div class="review-ctas">
+          <a class="btn btn-primary" href="https://maps.google.com/?q=Falafel+King+East+140+Whitham+Rd+Sheffield" target="_blank" rel="noopener">Read Google Reviews</a>
+          <a class="btn btn-secondary" href="https://www.instagram.com/falafel_king_east" target="_blank" rel="noopener">Instagram</a>
+        </div>
+        <p class="hygiene-note">Food hygiene rating: <strong>5 — Very Good</strong> · Sheffield City Council, Jul 2025</p>
       </div>
     </section>
 
@@ -237,13 +256,12 @@
         <p class="eyebrow">Location &amp; Hours</p>
         <h2>Find us on Whitham Road</h2>
         <div class="location-grid">
-          <div class="map-wrap">
-            <iframe
-              title="Map showing Falafel King East at 140 Whitham Rd, Broomhill, Sheffield S10 2SR"
-              src="https://www.google.com/maps?q=140%20Whitham%20Rd%2C%20Broomhill%2C%20Sheffield%20S10%202SR&amp;output=embed"
-              loading="lazy"
-              referrerpolicy="no-referrer-when-downgrade"
-              allowfullscreen></iframe>
+          <div class="map-wrap" id="map-wrap">
+            <div class="map-placeholder">
+              <p><strong>140 Whitham Rd</strong><br>Broomhill, Sheffield S10 2SR</p>
+              <button class="btn btn-primary" id="load-map" type="button">Load map</button>
+              <p class="map-note">The map loads from Google only when you tap.</p>
+            </div>
           </div>
           <div class="location-details">
             <address>
@@ -255,13 +273,13 @@
             <table class="hours-table">
               <caption class="visually-hidden">Opening hours</caption>
               <tbody>
-                <tr data-day="1"><th scope="row">Monday</th><td>10:00 AM – 8:00 PM</td></tr>
-                <tr data-day="2"><th scope="row">Tuesday</th><td>10:00 AM – 8:00 PM</td></tr>
-                <tr data-day="3"><th scope="row">Wednesday</th><td>10:00 AM – 8:00 PM</td></tr>
-                <tr data-day="4"><th scope="row">Thursday</th><td>10:00 AM – 8:00 PM</td></tr>
-                <tr data-day="5"><th scope="row">Friday</th><td>10:00 AM – 8:00 PM</td></tr>
-                <tr data-day="6"><th scope="row">Saturday</th><td>10:00 AM – 8:00 PM</td></tr>
-                <tr data-day="0"><th scope="row">Sunday</th><td>10:00 AM – 7:00 PM</td></tr>
+                <tr data-day="1"><th scope="row">Monday</th><td>10am–8pm</td></tr>
+                <tr data-day="2"><th scope="row">Tuesday</th><td>10am–8pm</td></tr>
+                <tr data-day="3"><th scope="row">Wednesday</th><td>10am–8pm</td></tr>
+                <tr data-day="4"><th scope="row">Thursday</th><td>10am–8pm</td></tr>
+                <tr data-day="5"><th scope="row">Friday</th><td>10am–8pm</td></tr>
+                <tr data-day="6"><th scope="row">Saturday</th><td>10am–8pm</td></tr>
+                <tr data-day="0"><th scope="row">Sunday</th><td>10am–7pm</td></tr>
               </tbody>
             </table>
             <a class="btn btn-primary" href="https://maps.google.com/?q=Falafel+King+East+140+Whitham+Rd+Sheffield" target="_blank" rel="noopener">Open in Google Maps</a>
@@ -275,7 +293,7 @@
     <div class="container footer-inner">
       <p><strong>FALAFEL KING EAST</strong> · Authentic Middle Eastern Street Food in Broomhill, Sheffield</p>
       <p>140 Whitham Rd, Broomhill, Sheffield S10 2SR · <a href="tel:01218247217">0121 824 7217</a></p>
-      <p class="demo-badge">Demo Preview</p>
+      <p class="footer-note">Wraps · Bowls · Specials · 5★ food hygiene rating</p>
     </div>
   </footer>
 
@@ -311,6 +329,8 @@
           var next = null;
           if (event.key === "ArrowRight") next = (i + 1) % tabs.length;
           if (event.key === "ArrowLeft") next = (i - 1 + tabs.length) % tabs.length;
+          if (event.key === "Home") next = 0;
+          if (event.key === "End") next = tabs.length - 1;
           if (next !== null) { event.preventDefault(); selectTab(next, true); }
         });
       });
@@ -334,14 +354,14 @@
       var dayMap = { Sun: 0, Mon: 1, Tue: 2, Wed: 3, Thu: 4, Fri: 5, Sat: 6 };
       var day = dayMap[values.weekday];
       var minutes = Number(values.hour) * 60 + Number(values.minute);
-      var closesAt = day === 0 ? 19 * 60 : 20 * 60; // Sun 7 PM, Mon-Sat 8 PM
+      var closesAt = day === 0 ? 19 * 60 : 20 * 60; // Sun 7pm, Mon-Sat 8pm
       var opensAt = 10 * 60;
 
       function formatTime(totalMinutes) {
         var h = Math.floor(totalMinutes / 60);
-        var suffix = h >= 12 ? "PM" : "AM";
+        var suffix = h >= 12 ? "pm" : "am";
         var hour12 = h % 12 === 0 ? 12 : h % 12;
-        return hour12 + ":00 " + suffix;
+        return hour12 + suffix;
       }
 
       var isOpen = minutes >= opensAt && minutes < closesAt;
@@ -352,6 +372,22 @@
         : minutes < opensAt
           ? "Closed · Opens " + formatTime(opensAt) + " today"
           : "Closed · Opens " + formatTime(opensAt) + " tomorrow";
+
+      /* Click-to-load map (faster page, no Google request until asked) */
+      var loadMap = document.getElementById("load-map");
+      if (loadMap) {
+        loadMap.addEventListener("click", function () {
+          var iframe = document.createElement("iframe");
+          iframe.title = "Map showing Falafel King East at 140 Whitham Rd, Broomhill, Sheffield S10 2SR";
+          iframe.src = "https://www.google.com/maps?q=140%20Whitham%20Rd%2C%20Broomhill%2C%20Sheffield%20S10%202SR&output=embed";
+          iframe.loading = "lazy";
+          iframe.referrerPolicy = "no-referrer-when-downgrade";
+          iframe.allowFullscreen = true;
+          var wrap = document.getElementById("map-wrap");
+          wrap.textContent = "";
+          wrap.appendChild(iframe);
+        });
+      }
 
       /* Highlight today's row in the hours table */
       var todayRow = document.querySelector('.hours-table tr[data-day="' + day + '"]');
