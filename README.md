@@ -53,27 +53,13 @@ python3 -m http.server 8000
 
 Then open <http://localhost:8000>. (Opening `index.html` directly in a browser also works.)
 
-## Phase 2: adding the real menu
+## Phase 2: the real menu
 
-Menu items in `index.html` are placeholders. Each one is marked with an HTML comment:
+The menu in `index.html` is transcribed from Falafel King East menu-board photos dated **Oct 2026** (supplied by elsa). Older menu photos (Apr 2023) are out of date and were not used, and delivery-platform prices were not used where they differ from the in-store board.
 
-```html
-<!-- MENU_ITEM_SLOT -->
-<article class="menu-item">
-  <div class="menu-item-top"><h4>Classic Falafel Wrap</h4><span class="price">£—</span></div>
-  <p>Crispy falafel with fresh salad and sauce, wrapped to order.</p>
-</article>
-```
+To update prices later, edit the menu section of `index.html` on a `preview/<feature-name>` branch and open a Pull Request against `main`. Only publish items and prices verified with the business.
 
-To publish the exact menu:
-
-1. Replace each item's name and description with the verified Google Maps menu wording.
-2. Replace each `£—` placeholder with the exact price (for example `£7.50`).
-3. Add or remove `<article class="menu-item">` blocks as needed — the grid reflows automatically.
-4. Update or remove the "Prices shown as £— are placeholders" note under the menu.
-5. Remove the **Demo Preview** badge in the footer when the site goes live for real.
-
-Only publish prices and items that have been verified with the business. Do not invent prices or reviews.
+Before launch, remove the **Demo Preview** badge in the footer.
 
 ## Notes
 

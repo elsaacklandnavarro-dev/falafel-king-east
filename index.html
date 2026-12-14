@@ -116,98 +116,102 @@
       </div>
     </section>
 
-    <!-- Menu -->
+    <!-- Menu: transcribed from Falafel King East menu-board photos dated Oct 2026.
+         Older (Apr 2023) menu photos are out of date and were not used. -->
     <section class="section" id="menu">
       <div class="container">
         <p class="eyebrow">Our Menu</p>
-        <h2>Street-food favourites, made fresh</h2>
-        <p class="section-intro">A preview of the menu structure. Exact items and prices are being confirmed — call <a href="tel:01218247217">0121 824 7217</a> for today’s menu.</p>
+        <h2>Wraps or salad bowls, made your way</h2>
+        <p class="section-intro">Pick your style, choose your favourite filling, and finish with your choice of sauce. In-store prices from the menu board — call <a href="tel:01218247217">0121 824 7217</a> to order or ask about allergens.</p>
 
         <div class="menu-tabs" role="tablist" aria-label="Menu categories">
-          <button class="menu-tab is-active" role="tab" id="tab-wraps" aria-controls="panel-wraps" aria-selected="true" type="button">Wraps &amp; Sandwiches</button>
-          <button class="menu-tab" role="tab" id="tab-boxes" aria-controls="panel-boxes" aria-selected="false" tabindex="-1" type="button">Boxes &amp; Platters</button>
-          <button class="menu-tab" role="tab" id="tab-sides" aria-controls="panel-sides" aria-selected="false" tabindex="-1" type="button">Sides, Mezze &amp; Drinks</button>
+          <button class="menu-tab is-active" role="tab" id="tab-wraps" aria-controls="panel-wraps" aria-selected="true" type="button">Wraps &amp; Bowls</button>
+          <button class="menu-tab" role="tab" id="tab-boxes" aria-controls="panel-boxes" aria-selected="false" tabindex="-1" type="button">Specials</button>
+          <button class="menu-tab" role="tab" id="tab-sides" aria-controls="panel-sides" aria-selected="false" tabindex="-1" type="button">Extras, Sauces &amp; Drinks</button>
         </div>
 
         <div class="menu-panel" role="tabpanel" id="panel-wraps" aria-labelledby="tab-wraps">
-          <h3 class="panel-heading">Wraps &amp; Sandwiches</h3>
-          <div class="menu-grid">
-            <!-- MENU_ITEM_SLOT: replace name, description and £— with the exact Google Maps menu item and price in Phase 2 -->
-            <article class="menu-item">
-              <div class="menu-item-top"><h4>Classic Falafel Wrap</h4><span class="price">£—</span></div>
-              <p>Crispy falafel with fresh salad and sauce, wrapped to order.</p>
-            </article>
-            <!-- MENU_ITEM_SLOT -->
-            <article class="menu-item">
-              <div class="menu-item-top"><h4>Falafel &amp; Hummus Wrap</h4><span class="price">£—</span></div>
-              <p>Falafel layered with creamy hummus, salad and pickles.</p>
-            </article>
-            <!-- MENU_ITEM_SLOT -->
-            <article class="menu-item">
-              <div class="menu-item-top"><h4>Halloumi &amp; Falafel Wrap</h4><span class="price">£—</span></div>
-              <p>Grilled halloumi and crispy falafel with salad and sauce.</p>
-            </article>
-            <!-- MENU_ITEM_SLOT -->
-            <article class="menu-item">
-              <div class="menu-item-top"><h4>Falafel Pitta Sandwich</h4><span class="price">£—</span></div>
-              <p>A classic pitta filled with falafel, salad and tahini-style sauce.</p>
-            </article>
+          <h3 class="panel-heading">Choose your favourite filling</h3>
+          <div class="table-wrap">
+            <table class="price-table">
+              <caption class="visually-hidden">Wrap and salad bowl prices by filling and size</caption>
+              <thead>
+                <tr><th scope="col">Filling</th><th scope="col">Regular</th><th scope="col">Large</th><th scope="col">Bowl</th></tr>
+              </thead>
+              <tbody>
+                <tr><th scope="row">Lamb Shawarma</th><td>£6.00</td><td>£7.00</td><td>£8.00</td></tr>
+                <tr><th scope="row">Lamb &amp; Falafel</th><td>£7.00</td><td>£8.00</td><td>£8.50</td></tr>
+                <tr><th scope="row">Lamb &amp; Halloumi</th><td>£7.00</td><td>£8.00</td><td>£8.50</td></tr>
+                <tr><th scope="row">Lamb &amp; Aubergine</th><td>£7.00</td><td>£8.00</td><td>£8.50</td></tr>
+                <tr><th scope="row">Lamb &amp; Spicy Potato</th><td>£7.00</td><td>£8.00</td><td>£8.50</td></tr>
+              </tbody>
+            </table>
           </div>
+          <p class="menu-note">Make it a meal for +£3.50. Ask in store for the full range of fillings and toppings.</p>
         </div>
 
         <div class="menu-panel" role="tabpanel" id="panel-boxes" aria-labelledby="tab-boxes">
-          <h3 class="panel-heading">Boxes &amp; Platters</h3>
+          <h3 class="panel-heading">King specials &amp; bowls</h3>
           <div class="menu-grid">
-            <!-- MENU_ITEM_SLOT -->
             <article class="menu-item">
-              <div class="menu-item-top"><h4>Falafel Mezze Box</h4><span class="price">£—</span></div>
-              <p>Falafel with hummus, salad, pickles and warm pitta.</p>
+              <div class="menu-item-top"><h4>King Special Wrap</h4><span class="price">£7.50</span></div>
+              <p>Choose any 3 toppings.</p>
             </article>
-            <!-- MENU_ITEM_SLOT -->
             <article class="menu-item">
-              <div class="menu-item-top"><h4>Falafel &amp; Rice Box</h4><span class="price">£—</span></div>
-              <p>Crispy falafel served over rice with fresh salad and sauce.</p>
+              <div class="menu-item-top"><h4>King Special Bowl Salad</h4><span class="price">£8.50</span></div>
+              <p>Choose any 3 toppings.</p>
             </article>
-            <!-- MENU_ITEM_SLOT -->
             <article class="menu-item">
-              <div class="menu-item-top"><h4>Falafel Salad Bowl</h4><span class="price">£—</span></div>
-              <p>A lighter bowl of falafel, crunchy salad and dressing.</p>
+              <div class="menu-item-top"><h4>Chicken &amp; Chips Bowl</h4><span class="price">£7.99</span></div>
             </article>
-            <!-- MENU_ITEM_SLOT -->
             <article class="menu-item">
-              <div class="menu-item-top"><h4>Sharing Mezze Platter</h4><span class="price">£—</span></div>
-              <p>A generous selection of mezze favourites, made for sharing.</p>
+              <div class="menu-item-top"><h4>Lamb &amp; Chips Bowl</h4><span class="price">£7.99</span></div>
             </article>
           </div>
         </div>
 
         <div class="menu-panel" role="tabpanel" id="panel-sides" aria-labelledby="tab-sides">
-          <h3 class="panel-heading">Sides, Mezze &amp; Drinks</h3>
+          <h3 class="panel-heading">Extras</h3>
           <div class="menu-grid">
-            <!-- MENU_ITEM_SLOT -->
+            <article class="menu-item"><div class="menu-item-top"><h4>Chips</h4><span class="price">£3.00</span></div></article>
+            <article class="menu-item"><div class="menu-item-top"><h4>Cheese Chips</h4><span class="price">£3.50</span></div></article>
+            <article class="menu-item"><div class="menu-item-top"><h4>Chicken Nugget &amp; Chips</h4><span class="price">£5.00</span></div></article>
+            <article class="menu-item"><div class="menu-item-top"><h4>Mozzarella Sticks</h4><span class="price">£4.00</span></div></article>
+            <article class="menu-item"><div class="menu-item-top"><h4>Onion Rings</h4><span class="price">£3.00</span></div></article>
+            <article class="menu-item"><div class="menu-item-top"><h4>Feta Cheese Salad</h4><span class="price">£5.00</span></div></article>
+            <article class="menu-item"><div class="menu-item-top"><h4>Lentil Soup</h4><span class="price">£2.00</span></div></article>
+          </div>
+
+          <h3 class="panel-heading panel-heading-spaced">Sauces</h3>
+          <ul class="tag-list">
+            <li>King Special</li>
+            <li>Tahini</li>
+            <li>Mint Yoghurt</li>
+            <li>Garlic Mayo</li>
+            <li>Hot Chilli</li>
+            <li>Sweet Chilli</li>
+            <li>Spicy Mayo</li>
+            <li>Sriracha</li>
+          </ul>
+
+          <h3 class="panel-heading panel-heading-spaced">Drinks</h3>
+          <div class="menu-grid">
             <article class="menu-item">
-              <div class="menu-item-top"><h4>Hummus &amp; Pitta</h4><span class="price">£—</span></div>
-              <p>Smooth hummus served with warm pitta bread.</p>
+              <div class="menu-item-top"><h4>Cans &amp; Water</h4><span class="price">£1.50</span></div>
+              <p>Cola, Diet Coke, Rio, Dr Pepper, Rubicon Mango, Rubicon Guava, Rubicon Passion, Fanta Orange, Fanta Twisted, 7UP, Mirinda Strawberry, Water.</p>
             </article>
-            <!-- MENU_ITEM_SLOT -->
             <article class="menu-item">
-              <div class="menu-item-top"><h4>Stuffed Vine Leaves</h4><span class="price">£—</span></div>
-              <p>Classic dolma, a staple of the mezze table.</p>
+              <div class="menu-item-top"><h4>Juices</h4><span class="price">£2.00</span></div>
+              <p>Apple, Orange, Summer Fruits.</p>
             </article>
-            <!-- MENU_ITEM_SLOT -->
             <article class="menu-item">
-              <div class="menu-item-top"><h4>Seasoned Fries</h4><span class="price">£—</span></div>
-              <p>Golden fries with house seasoning.</p>
-            </article>
-            <!-- MENU_ITEM_SLOT -->
-            <article class="menu-item">
-              <div class="menu-item-top"><h4>Soft Drinks</h4><span class="price">£—</span></div>
-              <p>Chilled soft drinks to go with your wrap or box.</p>
+              <div class="menu-item-top"><h4>Lipton Iced Tea</h4><span class="price">£2.50</span></div>
+              <p>Peach or Lemon.</p>
             </article>
           </div>
         </div>
 
-        <p class="menu-note">Prices shown as £— are placeholders for Phase 2. Please call for current prices and allergen information.</p>
+        <p class="menu-note">Prices transcribed from the in-store menu board (Oct 2026). Please ask in store about allergen content before ordering.</p>
       </div>
     </section>
 
