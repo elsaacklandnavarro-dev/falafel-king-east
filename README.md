@@ -7,13 +7,14 @@ A fast, mobile-first, single-page website for **Falafel King East** — authenti
 - **Hours:** Monday–Saturday 10:00 AM – 8:00 PM · Sunday 10:00 AM – 7:00 PM
 - **Google rating:** 4.8 stars across 128+ Google reviews
 
-No build step, no framework, no dependencies to install. Just three files:
+No build step, no framework, no dependencies to install. Just four files:
 
 | File | Purpose |
 | --- | --- |
 | `index.html` | Page structure, content, menu tabs and open-now logic |
 | `styles.css` | All styling (mobile-first, responsive) |
 | `README.md` | This file |
+| `.nojekyll` | Tells GitHub Pages to serve the files as-is, without Jekyll processing |
 
 All paths are relative (`styles.css`, `#menu`, …), so the site works at the root of a GitHub Pages domain, in a project sub-path (`username.github.io/repo-name/`), and opened locally.
 
@@ -32,7 +33,7 @@ Every later push to `main` redeploys automatically.
 
 ```bash
 git init
-git add index.html styles.css README.md
+git add index.html styles.css README.md .nojekyll
 git commit -m "Falafel King East website — Phase 1"
 git branch -M main
 git remote add origin https://github.com/<username>/falafel-king-east.git
@@ -44,6 +45,13 @@ Then complete steps 3–5 above.
 ### Custom domain (optional, later)
 
 In **Settings → Pages → Custom domain**, enter the domain and follow GitHub's DNS instructions, then enable **Enforce HTTPS** once the certificate is issued.
+
+## Branching workflow
+
+- `main` is production (GitHub Pages deploys from it). Never push experimental or unreviewed changes directly to `main`.
+- Do new work on a branch named `preview/<feature-name>` (for example `preview/phase-2-polish` or `preview/overnight-polish`).
+- Push that branch and open a Pull Request against `main` for review. Merge only once the change has been checked.
+- Note: GitHub Pages does **not** generate a live preview URL for Pull Requests by itself. A PR preview needs extra setup (for example a GitHub Actions workflow that publishes PR builds), or the branch can be previewed locally with the command below.
 
 ## Preview locally
 
@@ -71,7 +79,7 @@ To publish the exact menu:
 2. Replace each `£—` placeholder with the exact price (for example `£7.50`).
 3. Add or remove `<article class="menu-item">` blocks as needed — the grid reflows automatically.
 4. Update or remove the "Prices shown as £— are placeholders" note under the menu.
-5. Remove the **Demo Preview** badge in the footer when the site goes live for real.
+5. Remove the **Demo Preview** badge in the footer when the site goes live for real, and remove the `noindex, nofollow` robots meta tag in `index.html` so search engines can index the site.
 
 Only publish prices and items that have been verified with the business. Do not invent prices or reviews.
 
