@@ -1,0 +1,17 @@
+{
+  "name": "Falafel King East",
+  "short_name": "Falafel King East",
+  "description": "Authentic Middle Eastern street food in Broomhill, Sheffield.",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#141210",
+  "theme_color": "#141210",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+# Preview only: remove this file (and the noindex meta tag in index.html)
+# when the business approves launch.
+User-agent: *
+Disallow: /
