@@ -17,6 +17,10 @@ No build step, no framework and no dependencies. GitHub Pages serves `main` from
 | `styles.css` | All styling (mobile-first, responsive) |
 | `README.md` | This file |
 | `.nojekyll` | Serves files as-is without Jekyll processing |
+| `images/` | Food/shop photos (SVG-wrapped JPEGs, see below) |
+| `404.html` | Not-found page (paths assume the `/falafel-king-east/` Pages sub-path — update if a custom domain is added) |
+| `robots.txt` | Blocks indexing while this is a preview — remove at launch, with the `noindex` meta tag |
+| `site.webmanifest` / `icon.svg` | Web app manifest and favicon |
 
 ## Version 2 changes
 
@@ -40,7 +44,7 @@ No build step, no framework and no dependencies. GitHub Pages serves `main` from
 
 ## Confirm before launch
 
-Do not remove the `noindex, nofollow` robots meta tag until the business approves the site.
+Do not remove the `noindex, nofollow` robots meta tag (or `robots.txt`) until the business approves the site; remove both at launch.
 
 Confirm these directly with the owner:
 
@@ -48,8 +52,16 @@ Confirm these directly with the owner:
 2. **Full menu and prices.** Lamb board prices came from Elsa’s Oct 2026 menu-board photos. Falafel/chicken/halloumi items are listed without prices because delivery-platform prices may differ from in-store prices.
 3. **Meal deal.** Confirm what “make it a meal for +£3.50” includes.
 4. **Hours, halal status, allergens and delivery/collection** options.
-5. **Photos.** Current gallery photos came from the shop’s own public listings; confirm the owner’s permission before launch. No stock or AI food photos are used.
+5. **Photos.** The gallery uses the shop’s own photos from its Google/Instagram/Facebook listings. Confirm the owner is happy for them to be used before launch; no stock or AI food photos are used.
 6. **Reviews.** Add named review quotes only from real, attributable reviews.
+7. **Social-share image.** Done locally on `preview/overnight-2`: `og:image`/`twitter:image` now point at a plain `images/og-image.jpg` (900×526, extracted from the salad-counter photo), so apps like WhatsApp should show the photo in link previews once this branch is merged.
+
+## Branching workflow
+
+- `main` is production (GitHub Pages deploys from it). Please do not push experimental or unreviewed changes directly to `main`.
+- Do new work on a branch named `preview/<feature-name>`, push that branch, and open a Pull Request against `main` for review.
+- GitHub Pages does not generate a live preview URL for Pull Requests by itself; preview locally with the command below.
+- Photos in `images/` are SVG files with the JPEG embedded (the tooling used to add them could only push text files). They render as normal images; replacing them with plain `.jpg` files later is a drop-in change.
 
 ## Preview locally
 

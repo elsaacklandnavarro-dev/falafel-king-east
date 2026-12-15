@@ -520,6 +520,10 @@ img, iframe { max-width: 100%; }
   .photo-card-tall img { min-height: 100%; }
 }
 
+/* Hero photo (overnight polish 2) */
+.hero-photo { margin: 1.6rem 0 0; border-radius: var(--radius); overflow: hidden; border: 1px solid rgba(255,255,255,0.22); box-shadow: 0 18px 40px rgba(0,0,0,0.35); }
+.hero-photo img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 8; object-fit: cover; }
+@media (max-width: 560px) { .hero-photo img { aspect-ratio: 4 / 3; } }
 
 /* Version 3 premium polish */
 .hero-grid { align-items: center; }
