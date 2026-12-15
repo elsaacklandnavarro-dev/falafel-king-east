@@ -519,3 +519,45 @@ img, iframe { max-width: 100%; }
   .photo-card-tall { grid-row: span 2; }
   .photo-card-tall img { min-height: 100%; }
 }
+
+
+/* Version 3 premium polish */
+.hero-grid { align-items: center; }
+.hero-photo { margin: 0; position: relative; border-radius: 28px; overflow: hidden; box-shadow: 0 28px 70px rgba(0,0,0,.38); border: 1px solid rgba(255,255,255,.18); background: var(--charcoal-soft); }
+.hero-photo img { display: block; width: 100%; height: min(62vh, 560px); min-height: 360px; object-fit: cover; }
+.hero-photo figcaption { position: absolute; inset-inline: 1rem; bottom: 1rem; display: flex; justify-content: space-between; gap: 1rem; align-items: center; padding: .85rem 1rem; border-radius: 16px; color: #fff; background: rgba(20,18,16,.78); backdrop-filter: blur(10px); }
+.hero-photo figcaption span { color: #f3dfbd; font-size: .92rem; text-align: right; }
+.order-strip { background: #fff; border-bottom: 1px solid var(--line); }
+.order-steps { display: grid; grid-template-columns: repeat(3,1fr); gap: .75rem; align-items: center; padding-block: 1rem; }
+.order-steps p { display: flex; gap: .65rem; align-items: center; font-weight: 700; }
+.order-steps strong { display: grid; place-items: center; width: 34px; height: 34px; flex: none; border-radius: 50%; background: var(--saffron); color: var(--charcoal); }
+.order-steps > a { grid-column: 1 / -1; text-align: center; font-weight: 800; color: var(--herb-dark); }
+.dietary-note { margin-top: 1.25rem; padding: 1rem 1.15rem; border-left: 5px solid var(--herb); border-radius: 12px; background: rgba(21,128,61,.09); color: var(--ink); }
+.section-faq { background: #fff; }
+.faq-grid { display: grid; gap: 1rem; margin-top: 2rem; }
+.faq-grid article { border: 1px solid var(--line); border-radius: var(--radius); padding: 1.25rem; background: var(--cream); }
+.faq-grid h3 { font-size: 1.08rem; margin-bottom: .5rem; }
+.faq-grid p { color: var(--muted); }
+.popular-card, .menu-item, .photo-card { transition: transform .18s ease, box-shadow .18s ease; }
+.popular-card:hover, .menu-item:hover, .photo-card:hover { transform: translateY(-3px); box-shadow: var(--shadow); }
+@media (max-width: 560px) {
+  .hero-photo img { height: 380px; min-height: 380px; }
+  .hero-photo figcaption { align-items: flex-start; flex-direction: column; gap: .15rem; }
+  .hero-photo figcaption span { text-align: left; }
+  .order-steps { grid-template-columns: 1fr; }
+  .order-steps p { justify-content: flex-start; }
+}
+@media (min-width: 720px) {
+  .hero-grid { grid-template-columns: 1.05fr .75fr; }
+  .info-card { grid-column: 1 / -1; }
+  .quick-info { grid-template-columns: repeat(4,1fr); }
+  .quick-info div { flex-direction: column; gap: .2rem; }
+  .quick-info dd { text-align: left; }
+  .order-steps { grid-template-columns: repeat(3,1fr) auto; }
+  .order-steps > a { grid-column: auto; }
+  .faq-grid { grid-template-columns: repeat(2,1fr); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .popular-card, .menu-item, .photo-card { transition: none; }
+  .popular-card:hover, .menu-item:hover, .photo-card:hover { transform: none; }
+}

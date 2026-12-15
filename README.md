@@ -30,6 +30,14 @@ No build step, no framework and no dependencies. GitHub Pages serves `main` from
 - Removed the external Google Font; the page now uses fast system fonts.
 - Improved menu-tab keyboard support and local-business schema.
 
+## Version 3 changes
+
+- Added a premium hero photo using the existing real-food gallery asset, with preload and high fetch priority.
+- Added a three-step ordering strip and a clear vegetarian / halal / allergen guidance note without inventing business facts.
+- Added a “Before you order” FAQ covering vegetarian options, halal/allergens, ordering and hours.
+- Improved social sharing metadata, image decoding, card hover states and reduced-motion handling.
+- Kept `noindex, nofollow` and all launch-confirmation items below.
+
 ## Confirm before launch
 
 Do not remove the `noindex, nofollow` robots meta tag until the business approves the site.
@@ -40,7 +48,7 @@ Confirm these directly with the owner:
 2. **Full menu and prices.** Lamb board prices came from Elsa’s Oct 2026 menu-board photos. Falafel/chicken/halloumi items are listed without prices because delivery-platform prices may differ from in-store prices.
 3. **Meal deal.** Confirm what “make it a meal for +£3.50” includes.
 4. **Hours, halal status, allergens and delivery/collection** options.
-5. **Photos.** Add real food/shop photos only with the owner’s permission; no stock or AI food photos are used.
+5. **Photos.** Current gallery photos came from the shop’s own public listings; confirm the owner’s permission before launch. No stock or AI food photos are used.
 6. **Reviews.** Add named review quotes only from real, attributable reviews.
 
 ## Preview locally
